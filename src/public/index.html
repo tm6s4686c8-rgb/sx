@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitesmith – Website-Agent</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' font-family='sans-serif' font-size='30' font-weight='700' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">Sitesmith</div>
+      <p class="logo-sub">Websites für Kunden</p>
+      <nav>
+        <a href="#/uebersicht" data-route="uebersicht">Übersicht</a>
+        <a href="#/kunden" data-route="kunden">Kunden</a>
+        <a href="#/projekte" data-route="projekte">Projekte</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="badge" id="llm-status">…</span>
+      </div>
+    </aside>
+
+    <main id="view" class="view" aria-live="polite">
+      <div class="loading">Wird geladen …</div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <dialog id="dialog">
+    <form method="dialog" id="dialog-form"></form>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
